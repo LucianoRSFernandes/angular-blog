@@ -2,14 +2,26 @@
     <app-menu-title></app-menu-title>
 </header>
 
-<app-menu-title></app-menu-title>
-
 <div class="container__articles">
     <div class="articles__main">
-        <app-big-card></app-big-card>
+        <app-big-card
+            photoCover="https://angular.dev/update-guide"
+            cardTitle="Guia de Atualização do Angular"
+            cardDescription="O Guia de Atualização com opções disponíveis" >
+        </app-big-card>
     </div>
     <div class="articles__orthers">
-        <app-small-card></app-small-card>
-        <app-small-card></app-small-card>
-        <app-small-card></app-small-card>
+        <app-small-card>
+            cardTitle="Roteiro Angular"
+            photoCover="https://angular.dev/roadmap"
+        </app-small-card>
+        <app-small-card>
+            cardTitle="Enciclopédia Angular"
+            photoCover="https://angular.dev/errors"
+        </app-small-card>
+        <app-small-card>
+            cardTitle="Angular Playground"
+            photoCover="https://angular.dev/playground?template=0-hello-world"
+        </app-small-card>
     </div>
+</div>
